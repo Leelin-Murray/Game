@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://duwh0rlotr3gd"]
+
+[ext_resource type="PackedScene" uid="uid://bim60u42sraxc" path="res://enviroment.tscn" id="1_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://disx0ku6uxok6" path="res://player.tscn" id="2_feb5d"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Enviroment" parent="." instance=ExtResource("1_e2o6t")]
+offset_left = 389.0
+offset_top = -113.0
+offset_right = 2309.0
+offset_bottom = 967.0
+
+[node name="Player" parent="." instance=ExtResource("2_feb5d")]
+position = Vector2(404, 617)

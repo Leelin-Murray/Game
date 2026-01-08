@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://2fr1crhk8kjn"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_n74wa"]
+
+[node name="killzone" type="Area2D"]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("WorldBoundaryShape2D_n74wa")
+
+[node name="Timer" type="Timer" parent="CollisionShape2D"]
+wait_time = 0.6
+one_shot = true
